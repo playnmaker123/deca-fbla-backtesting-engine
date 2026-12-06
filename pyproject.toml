@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "deca-fbla-backtesting-engine"
+version = "0.2.0"
+description = "Strategy-neutral, explicit-order SMG-style short-account simulator"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+smg-backtest = "deca_fbla_backtesting_engine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

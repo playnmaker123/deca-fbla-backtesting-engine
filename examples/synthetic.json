@@ -1,0 +1,15 @@
+{
+  "start": "2025-09-08",
+  "end": "2025-09-10",
+  "sessions": ["2025-09-08", "2025-09-09", "2025-09-10"],
+  "rules": {"positive_cash_interest": 0, "negative_cash_interest": 0},
+  "orders": [
+    {"order_id": "demo-entry", "symbol": "DEMO", "date": "2025-09-08", "action": "SHORT_SELL", "quantity": 100, "order_type": "MARKET", "eligible": true},
+    {"order_id": "demo-cover", "symbol": "DEMO", "date": "2025-09-09", "action": "SHORT_COVER", "quantity": 100, "order_type": "MARKET"}
+  ],
+  "quotes": [
+    {"symbol": "DEMO", "date": "2025-09-08", "close": 10, "tradable": true, "mark_valid": true},
+    {"symbol": "DEMO", "date": "2025-09-09", "close": 9, "tradable": true, "mark_valid": true},
+    {"symbol": "DEMO", "date": "2025-09-10", "close": 9, "tradable": true, "mark_valid": true}
+  ]
+}
