@@ -24,9 +24,8 @@ performance result for this standalone package.
 
 I stopped actively trading for roughly the last two months. The scheduled
 AI-assisted workflow was using so much of my ChatGPT allowance that I did not
-have enough left for homework. At that point, keeping the trading workflow
-running was not worth losing the usage I needed for school.
-
+have enough left for other projects. At that point, keeping the trading workflow
+running was not worth losing usage.
 I think we might have had a shot at qualifying for ICDC if I had kept trading,
 but that is a personal what-if—not something a backtest proves. Our placement
 came from team decisions and a broader private research workflow, not a ranking
